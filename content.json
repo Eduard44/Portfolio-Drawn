@@ -1,0 +1,162 @@
+{
+  "email": "eduardcreatives@gmail.com",
+  "upwork": "https://www.upwork.com/freelancers/~01428de102a3848570",
+  "fiverr": "",
+  "intro": "8MZI8dGMf3o",
+  "featured": [
+    { "page": "short-form", "video": "xiMx0lyE8Zk", "image": "cinema-scene.jpg" },
+    { "page": "long-form", "video": "A8opsKvTo7w", "image": "brian-urban-square.jpg" },
+    { "page": "animation", "video": "F7xrhBdqYp0" },
+    { "page": "motion-graphics", "video": "MboQ29bv4EY" }
+  ],
+  "pages": [
+    {
+      "slug": "long-form",
+      "title": "Long-form",
+      "text": "Long videos that are easy to watch from start to finish. Clean cuts, good pacing and clear storytelling.",
+      "shape": "wide",
+      "projects": [
+        {
+          "title": "Self-improvement challenge",
+          "client": "Brian Urban",
+          "video": "A8opsKvTo7w",
+          "did": "Shaped the story, designed visuals to match the brand, cleaned up the audio and added sound effects and music.",
+          "software": ""
+        },
+        {
+          "title": "What's Hiding in the Palawan Underground River?",
+          "client": "Travel vlog, my own channel",
+          "video": "hxoxMfjChXs",
+          "did": "",
+          "software": ""
+        },
+        {
+          "title": "I Returned to This Abandoned Place",
+          "client": "Ryan Rigby",
+          "video": "yhWBACdNjnk",
+          "did": "Sourced and edited the visuals and sound effects, tightened the footage and added subtitles.",
+          "software": "",
+          "small": true
+        },
+        {
+          "title": "We Raced in the Parking Lot",
+          "client": "Ryan Rigby",
+          "video": "esQ2MvuMtSc",
+          "did": "",
+          "software": "",
+          "small": true
+        }
+      ]
+    },
+    {
+      "slug": "short-form",
+      "title": "Short-form",
+      "text": "Short videos for TikTok, Reels and YouTube Shorts. Fast edits and captions that hold attention.",
+      "shape": "tall",
+      "projects": [
+        {
+          "id": "freelance-digital-marketing",
+          "title": "How Does Freelance Digital Marketing Work?",
+          "client": "",
+          "video": "xiMx0lyE8Zk",
+          "did": "Shaped the story and pacing, and added sound design and small zooms. Made all the motion graphics, subtitles and animated scenes from scratch.",
+          "software": "After Effects, DaVinci Resolve"
+        },
+        {
+          "title": "What Is Success?",
+          "client": "Podcast with Chef Akmal Anuar",
+          "video": "tjpHwOO_Bpw",
+          "did": "Found the best moments, added subtitles and motion graphics, cleaned up the audio, and added sound design and music.",
+          "software": "After Effects, DaVinci Resolve"
+        },
+        {
+          "title": "Why Innovation Is Dying",
+          "client": "Podcast with Chef Akmal Anuar",
+          "video": "KShHNc3jQEg",
+          "did": "Edited with subtitles, B-roll and background music.",
+          "software": "DaVinci Resolve"
+        },
+        { "title": "Ballet Ad", "client": "", "video": "v2fkyn78yl8", "did": "A smooth, minimalist ad with animated text.", "software": "" },
+        { "title": "Tour A, El Nido", "client": "Travel vlog, my own channel", "video": "NnRX1hec2PM", "did": "", "software": "" },
+        { "title": "Get Promoted Within 6 Months", "client": "", "video": "", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "motion-graphics",
+      "title": "Motion graphics",
+      "text": "Moving type, shapes and graphics that make an idea clear. Made for intros, ads and explainers.",
+      "shape": "square",
+      "projects": [
+        { "title": "Console background", "client": "", "video": "40HgK8HAl1g", "did": "", "software": "" },
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "animation",
+      "title": "Animation",
+      "text": "Illustrations and characters brought to life, from short loops to full scenes.",
+      "shape": "square",
+      "projects": [
+        { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
+        {
+          "title": "Character Rigging and Animation",
+          "client": "",
+          "video": "F7xrhBdqYp0",
+          "did": "A looping scene where I rigged and animated every character. Her eyes lead you to the notification, then her face and body react, while people walk by in the background and foreground.",
+          "software": "",
+          "loop": true
+        },
+        {
+          "title": "Animated scenes for a reel",
+          "client": "",
+          "video": "",
+          "image": "cinema-scene.jpg",
+          "link": "../short-form/#freelance-digital-marketing",
+          "did": "Animated from scratch in After Effects.",
+          "software": ""
+        },
+        { "title": "Logo and mascot animation", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "Animated the logo and mascot for a designer's brand.", "software": "" },
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
+        { "title": "World Chess Championship", "client": "", "video": "4AVIMkHB_G4", "did": "Animation with full sound design.", "software": "" },
+        { "title": "Card Symbols Morphing", "client": "", "video": "QuTWSuHgHHg", "did": "The four card suits morph into each other in a seamless loop, back to the first one.", "software": "After Effects", "loop": true },
+        { "title": "Nature Elements Morphing", "client": "", "video": "RIgUilSQS44", "did": "Water, leaf and fire morph from one to the next in a seamless loop.", "software": "", "loop": true },
+        { "title": "Match Cut", "client": "", "video": "CrEZ5EHI5lw", "did": "A match swings and turns into a sword, joined by a match cut transition.", "software": "" },
+        { "title": "Eye Hypnosis", "client": "", "video": "oAtT6LjqcrQ", "did": "A looping animation where something new happens each time the eye opens.", "software": "", "loop": true },
+        { "title": "One Draws, the Other Erases", "client": "", "video": "kwR-2u7cbgQ", "did": "A looping animation where a pen draws a circle and a pencil erases it.", "software": "", "loop": true },
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "sound-design",
+      "title": "Sound design",
+      "text": "Effects, ambience and music that match the mood and give every movement weight. Best with headphones.",
+      "shape": "square",
+      "projects": [
+        { "title": "How Does Freelance Digital Marketing Work?", "client": "", "video": "xiMx0lyE8Zk", "image": "cinema-scene.jpg", "did": "Sound designed in every aspect of the edit.", "software": "DaVinci Resolve" },
+        { "title": "World Chess Championship", "client": "", "video": "4AVIMkHB_G4", "did": "Animation with full sound design.", "software": "" },
+        { "title": "Self-improvement challenge", "client": "Brian Urban", "video": "A8opsKvTo7w", "image": "brian-urban-square.jpg", "did": "Cleaned up the audio and added sound effects and music.", "software": "" },
+        { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Daniel Latto",
+      "company": "",
+      "text": "I have worked with Eduard for such a long time as my personal video editor. I am his first client and we still work to this day. He is extremely loyal and has helped me out many times when needed him to edit for me. From when he was just editing for my Youtube Channel to now where I run a SMM Advertisement online company, he stuck through. I coudn't recommend him enough."
+    },
+    {
+      "name": "Tim Oldiges",
+      "company": "Headgate",
+      "text": "We have been working with Eduard Milushev for many years in the field of video editing now. We are always stunned about his flexibility, customer centric attitude and his fast response rate. He is trustworthy service provider who delivers great value for the right price. We can definitely recommend working with Eduard."
+    },
+    {
+      "name": "Tim Dennis",
+      "company": "Give me 20 Life",
+      "text": "Eduard is a professional Video Editor and is great to work with. He actively listens and transparent in our business practices."
+    }
+  ]
+}
