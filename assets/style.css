@@ -196,3 +196,59 @@ html:not(.js) .button { background: var(--graphite); }
   .play { width: 3.25rem; height: 3.25rem; left: .75rem; bottom: .75rem; }
   .wides { row-gap: 3.5rem; }
 }
+
+/* The large player on a computer */
+.player { margin: auto; padding: 3.25rem 1.25rem 1.25rem; border: 0; max-width: none; max-height: none; overflow: visible; background: var(--paper); color: var(--graphite); }
+.player::backdrop { background: rgb(20 23 26 / .72); }
+.player .ink { visibility: visible !important; }
+.player .media { --h: calc(100vh - 9rem); }
+.player .wide .media { width: min(84vw, 70rem, var(--h) * 16 / 9); }
+.player .square .media { width: min(84vw, 48rem, var(--h)); }
+.player .tall .media { width: min(84vw, var(--h) * 9 / 16); }
+.close { position: absolute; top: .5rem; right: 1.25rem; padding: .5rem 0; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+
+/* Computers: a centred page, normal text sizes, more side by side */
+@media (min-width: 64rem) {
+  :root { --pad: max(3rem, (100vw - 75rem) / 2); --gap: 5rem; }
+  body { font-size: 1.0625rem; }
+  .top { font-size: 1rem; }
+  .logo { font-size: 1.25rem; }
+  .button { min-height: 3.25rem; padding: .5rem 1.75rem; font-size: 1.125rem; }
+
+  .opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 4rem; align-items: center; padding: 3.5rem var(--pad) 0; }
+  .hero, .intro { padding: 0; }
+  .hero h1 { font-size: 10rem; }
+  .lead { flex-direction: column; align-items: start; gap: 1.75rem; margin-top: 2.25rem; }
+  .lead p { font-size: 1.375rem; }
+
+  .block > h2 { font-size: 1.5rem; }
+  .grid { gap: 3rem 1.75rem; }
+  .squares { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .block .squares { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .wides .project:not(.small) { grid-column: auto; }
+  .project h2, .project h3 { font-size: 1.1875rem; margin-top: .9rem; }
+  .project p { font-size: 1rem; }
+  .frame { padding: .5rem; }
+  .play { width: 2.75rem; height: 2.75rem; left: .75rem; bottom: .75rem; }
+  .play > svg:not(.ink, .fill) { width: 1.2rem; }
+
+  .worklist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1.75rem; margin-top: 0; }
+  .worklist li > .rule { display: none; }
+  .worklist a { flex-direction: column; align-items: start; gap: 1rem; padding: 0; }
+  .worklist b { font-size: 1.25rem; letter-spacing: 0; }
+  .worklist a:hover b { text-decoration-thickness: 3px; text-underline-offset: .25em; }
+  .worklist .art { width: 8.5rem; }
+
+  .reviews { font-size: 1rem; }
+  .about { grid-template-columns: 15rem minmax(0, 1fr); gap: 4rem; }
+  .about .large { font-size: 1.5rem; max-width: 34em; margin-bottom: 1.25rem; }
+
+  .pagehead { padding-top: 3rem; padding-bottom: 2.5rem; }
+  .pagehead h1 { font-size: 3.5rem; }
+  .pagehead p { margin-top: 1rem; font-size: 1.1875rem; }
+  .pagehead .art { width: 13rem; }
+  .contact { padding-bottom: 2.5rem; }
+  .contact h2 { font-size: 2.75rem; margin-bottom: 1.5rem; }
+  .contact .art { width: 14rem; }
+  .address { margin-top: 2.25rem; }
+}

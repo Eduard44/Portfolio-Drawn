@@ -23,20 +23,42 @@ menuButton.addEventListener("click", () => {
 });
 
 // Load the YouTube player only after a click, one video at a time.
+// On a phone it plays in place; on a computer it opens large in the middle of the screen.
+const desktop = matchMedia("(min-width: 64rem)");
+const player = document.querySelector(".player");
+const stage = player.querySelector(".frame");
 let playing = null;
+
+function makePlayer(button) {
+  const frame = document.createElement("iframe");
+  const id = button.dataset.video;
+  const loop = "loop" in button.dataset ? `&loop=1&playlist=${id}` : "";
+  frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${loop}`;
+  frame.title = button.getAttribute("aria-label").replace("Play ", "");
+  frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+  frame.allowFullscreen = true;
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  return frame;
+}
+
 document.querySelectorAll(".video").forEach((button) => {
   button.addEventListener("click", () => {
     if (playing) playing.frame.replaceWith(playing.button);
-    const frame = document.createElement("iframe");
-    const id = button.dataset.video;
-    const loop = "loop" in button.dataset ? `&loop=1&playlist=${id}` : "";
-    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${loop}`;
-    frame.title = button.getAttribute("aria-label").replace("Play ", "");
-    frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
-    frame.allowFullscreen = true;
-    frame.referrerPolicy = "strict-origin-when-cross-origin";
-    button.replaceWith(frame);
+    playing = null;
+    const frame = makePlayer(button);
+    if (desktop.matches) {
+      stage.className = `frame ${button.dataset.shape}`;
+      stage.querySelector(".media").replaceChildren(frame);
+      player.showModal();
+      draw(stage);
+      play(stage);
+    } else {
+      button.replaceWith(frame);
+      playing = { frame, button };
+    }
     frame.focus();
-    playing = { frame, button };
   });
 });
+player.querySelector(".close").addEventListener("click", () => player.close());
+player.addEventListener("click", (e) => { if (e.target === player) player.close(); });
+player.addEventListener("close", () => stage.querySelector(".media").replaceChildren());

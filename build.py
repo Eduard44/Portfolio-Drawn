@@ -21,10 +21,14 @@ def frame(shape, inside, more=""):
     return f'<div class="frame {shape}" data-drawn="box"{more}><div class="media">{inside}</div></div>'
 
 
+# The real shape of a video, for the big player: some covers are cropped square.
+SHAPES = {x["video"]: p["shape"] for p in PAGES if p["shape"] != "square" for x in p["projects"] if x["video"]}
+
+
 def video(vid, title, img, shape, loop=False):
     return frame(
         shape,
-        f'<button class="video" type="button" data-video="{e(vid)}"{" data-loop" if loop else ""} '
+        f'<button class="video" type="button" data-video="{e(vid)}" data-shape="{SHAPES.get(vid, shape)}"{" data-loop" if loop else ""} '
         f'aria-label="Play {e(title)}"><img src="{img}" alt="">{PLAY}</button>',
     )
 
@@ -74,6 +78,10 @@ def layout(root, title, desc, current, main):
 <p class="address"><a href="{MAIL}">{e(C["email"])}</a>{links}</p></div>
 {art("pencil")}
 </footer>
+<dialog class="player" aria-label="Video">
+<button class="close" type="button">Close</button>
+<div class="frame" data-drawn="box"><div class="media"></div></div>
+</dialog>
 </body>
 </html>
 """
@@ -137,7 +145,8 @@ def home():
         if (ROOT / "assets/resume.pdf").exists()
         else ""
     )
-    return f"""<section class="hero">
+    return f"""<div class="opening">
+<section class="hero">
 <h1 data-drawn="name"><span>Eduard</span></h1>
 <div class="lead"><p>I edit videos, animate and design sound for creators and brands.</p>
 <a class="button" data-drawn="box" data-fill="solid" href="{MAIL}">Email me</a></div>
@@ -145,6 +154,7 @@ def home():
 <section class="intro" aria-label="Introduction video">
 {video(C["intro"], "my 15-second introduction", "assets/img/intro.jpg", "wide")}
 </section>
+</div>
 <section class="block"><h2>Selected work</h2>{RULE}{featured()}</section>
 <section class="block"><h2>All work</h2>{RULE}{worklist("")}</section>
 <section class="block"><h2>Reviews</h2>{RULE}<div class="reviews">{reviews}</div></section>
