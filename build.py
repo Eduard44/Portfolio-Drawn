@@ -82,6 +82,18 @@ def layout(root, title, desc, current, main):
 <button class="close" type="button">Close</button>
 <div class="frame" data-drawn="box"><div class="media"></div></div>
 </dialog>
+<dialog class="mail" aria-labelledby="mail-title">
+<button class="close" type="button">Close</button>
+<h2 id="mail-title">Email me</h2>
+<p class="mail-address">{e(C["email"])}</p>
+<button class="button copy" type="button" data-drawn="box" data-fill="solid" data-email="{e(C["email"])}"><span aria-live="polite">Copy email address</span></button>
+<p>Or write to me now in:</p>
+<ul>
+<li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={e(C["email"])}" target="_blank" rel="noopener">Gmail</a></li>
+<li><a href="https://outlook.live.com/mail/0/deeplink/compose?to={e(C["email"])}" target="_blank" rel="noopener">Outlook</a></li>
+<li><a href="{MAIL}" data-app>My email app</a></li>
+</ul>
+</dialog>
 </body>
 </html>
 """

@@ -207,6 +207,15 @@ html:not(.js) .button { background: var(--graphite); }
 .player .tall .media { width: min(84vw, var(--h) * 9 / 16); }
 .close { position: absolute; top: .5rem; right: 1.25rem; padding: .5rem 0; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 
+/* The ways to email, on a computer */
+.mail { margin: auto; width: min(28rem, 92vw); padding: 2rem 2.25rem 2.25rem; border: 0; background: var(--paper); color: var(--graphite); }
+.mail::backdrop { background: rgb(20 23 26 / .72); }
+.mail h2 { font-size: 1.5rem; line-height: 1.25; }
+.mail-address { margin: .5rem 0 1.25rem; font-size: 1.1875rem; overflow-wrap: anywhere; user-select: all; }
+.mail .copy { width: 100%; justify-content: center; }
+.mail .copy + p { margin-top: 1.75rem; }
+.mail ul { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; list-style: none; padding: 0; margin-top: .5rem; font-weight: 700; }
+
 /* Computers: a centred page, normal text sizes, more side by side */
 @media (min-width: 64rem) {
   :root { --pad: max(3rem, (100vw - 75rem) / 2); --gap: 5rem; }

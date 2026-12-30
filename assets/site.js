@@ -62,3 +62,28 @@ document.querySelectorAll(".video").forEach((button) => {
 player.querySelector(".close").addEventListener("click", () => player.close());
 player.addEventListener("click", (e) => { if (e.target === player) player.close(); });
 player.addEventListener("close", () => stage.querySelector(".media").replaceChildren());
+
+// On a computer without an email app, a plain email link only shows an error.
+// So there we offer a choice. Phones always have an email app: the link opens it.
+const mail = document.querySelector(".mail");
+const copy = mail.querySelector(".copy");
+const copyLabel = copy.querySelector("span");
+document.querySelectorAll('a[href^="mailto:"]:not([data-app])').forEach((link) => {
+  link.addEventListener("click", (e) => {
+    if (matchMedia("(pointer: coarse)").matches) return;
+    e.preventDefault();
+    copyLabel.textContent = "Copy email address";
+    mail.showModal();
+  });
+});
+copy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(copy.dataset.email);
+    copyLabel.textContent = "Copied!";
+  } catch {
+    getSelection().selectAllChildren(mail.querySelector(".mail-address"));
+    copyLabel.textContent = "Press Ctrl + C to copy";
+  }
+});
+mail.querySelector(".close").addEventListener("click", () => mail.close());
+mail.addEventListener("click", (e) => { if (e.target === mail) mail.close(); });
